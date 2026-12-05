@@ -1,6 +1,37 @@
 {
-  "updatedAt": 1796452477032,
+  "updatedAt": 1796489523905,
   "folders": [
+    {
+      "folder": "pqaCd9z6xz6Iaev2EdlY",
+      "images": [
+        {
+          "public_id": "t3kmepyarvsqh4gjld2z",
+          "url": "https://res.cloudinary.com/dmqnuzexg/image/upload/v1796483671/nishat/products/pqaCd9z6xz6Iaev2EdlY/main/t3kmepyarvsqh4gjld2z.webp"
+        },
+        {
+          "public_id": "qolhctwjladnq5fixbtk",
+          "url": "https://res.cloudinary.com/dmqnuzexg/image/upload/v1796483634/nishat/products/pqaCd9z6xz6Iaev2EdlY/colors/blue/qolhctwjladnq5fixbtk.webp"
+        }
+      ]
+    },
+    {
+      "folder": "nishat/catalog/categories",
+      "images": [
+        {
+          "public_id": "banu9cu55fdkvzorhdzt",
+          "url": "https://res.cloudinary.com/dmqnuzexg/image/upload/v1796483528/nishat/catalog/categories/banu9cu55fdkvzorhdzt.webp"
+        }
+      ]
+    },
+    {
+      "folder": "nishat/catalog/collections",
+      "images": [
+        {
+          "public_id": "jyubo6fxe486yt2onda2",
+          "url": "https://res.cloudinary.com/dmqnuzexg/image/upload/v1796483404/nishat/catalog/collections/jyubo6fxe486yt2onda2.webp"
+        }
+      ]
+    },
     {
       "folder": "temp_1794313252794_0spbc",
       "images": [
